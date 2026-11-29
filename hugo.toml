@@ -1,5 +1,4 @@
-# 绑定正式域名后，改成完整的 https://blog.…/ 地址。
-baseURL = "/"
+baseURL = "https://blog.jayxiao.de/"
 title = "Carrot 的博客"
 theme = "PaperMod"
 defaultContentLanguage = "zh"
