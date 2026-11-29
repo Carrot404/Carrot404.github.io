@@ -11,7 +11,7 @@ isCJKLanguage: true
 
 # Super-Agent
 
-### /Super-Agent
+### Super-Agent
 
 以 Coding Agent 为代表的单任务 Agent 已经证明，模型能够使用工具解决复杂问题，且越来越少需要人类持续监控和逐步干预。模型的多 Agent 协同能力也在提升，使跨会话的组织与调度变得可行，人的角色正逐步上移到更高层的**决策与验收**。
 
