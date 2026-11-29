@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 72" role="img" aria-labelledby="title">
+  <title id="title">思源笔记发布到 GitHub，再由 Vercel 构建</title>
+  <rect width="520" height="72" rx="12" fill="#eef4ec"/>
+  <text x="260" y="44" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#24412d">思源笔记　→　GitHub　→　Vercel</text>
+</svg>

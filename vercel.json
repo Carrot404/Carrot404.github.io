@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "hugo",
+  "buildCommand": "hugo",
+  "outputDirectory": "public",
+  "build": { "env": { "HUGO_VERSION": "0.170.1" } }
+}

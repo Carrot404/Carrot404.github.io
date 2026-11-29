@@ -1,0 +1,17 @@
+# 绑定正式域名后，改成完整的 https://blog.…/ 地址。
+baseURL = "/"
+title = "Carrot 的博客"
+theme = "PaperMod"
+defaultContentLanguage = "zh"
+
+[languages.zh]
+  locale = "zh-CN"
+  hasCJKLanguage = true
+
+[params]
+  mainSections = ["posts"]
+  DateFormat = "2006-01-02"
+
+[params.homeInfoParams]
+  Title = "Carrot 的笔记"
+  Content = "记录折腾工具时遇到的问题、试过的方法，以及值得留下的日常片段。"
